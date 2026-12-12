@@ -21,12 +21,15 @@
 
 연필 버튼을 누른 후 두 칸을 차례로 누르거나 끌어 놓으면 서로 자리를 바꿉니다. 키 위치는 고정됩니다. 저장하면 2×2, 한 줄, 4×5의 편집 결과가 이 브라우저에 각각 남습니다. 되돌리기는 직전 편집을 취소하고, 기본 배치는 현재 배열만 초기화합니다. 저장 전 취소 또는 Esc로 편집을 버릴 수 있습니다.
 
+**빼기**를 켜고 사용하지 않을 패드를 하나 이상 누른 뒤 **저장**하세요. 뺀 칸은 다른 패드와 키의 위치를 바꾸지 않고 비워 둡니다. 그 키도 소리가 나지 않습니다. 위치 편집에서 ＋를 누르면 해당 소리만 복원됩니다. 이미 선택한 패드는 빼기 버튼이나 Delete로 뺄 수 있습니다.
+
 ## 녹음 출처
 
 - 국립국악원 국악기 디지털 음원 [꽹과리](https://www.gugak.go.kr/digitaleum/front/monotone/list.do?instrCd=19828), [장구](https://www.gugak.go.kr/digitaleum/front/monotone/list.do?instrCd=19847), [징](https://www.gugak.go.kr/digitaleum/front/monotone/list.do?instrCd=19859) · [공공누리 제1유형](https://www.kogl.or.kr/open/info/license_info/by.do)
 - 한국저작권위원회 [국악기_사물북5](https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13265852) · 공유마당 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)
 
 타격 부분을 발췌하고 여백, 저역, 음량, 감쇠를 조절해 무손실 FLAC으로 변환했습니다. 전체 출처와 라이선스는 앱의 ‘음원 및 서체’에서 확인하세요.
+
 
 
 
