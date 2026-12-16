@@ -1,0 +1,15 @@
+{
+  "name": "사물패드 · 사물놀이 연주",
+  "short_name": "사물패드",
+  "description": "꽹과리, 장구, 북, 징을 패드로 연주해 보세요. 실제 국악기 녹음과 메트로놈을 담았습니다.",
+  "lang": "ko",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101a1c",
+  "theme_color": "#101a1c",
+  "icons": [
+    { "src": "preview.png", "sizes": "1366x768", "type": "image/png", "purpose": "any" }
+  ]
+}
