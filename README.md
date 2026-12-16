@@ -30,7 +30,7 @@
 - 국립국악원 국악기 디지털 음원 [꽹과리](https://www.gugak.go.kr/digitaleum/front/monotone/list.do?instrCd=19828), [장구](https://www.gugak.go.kr/digitaleum/front/monotone/list.do?instrCd=19847), [징](https://www.gugak.go.kr/digitaleum/front/monotone/list.do?instrCd=19859) · [공공누리 제1유형](https://www.kogl.or.kr/open/info/license_info/by.do)
 - 한국저작권위원회 [국악기_사물북5](https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200020&wrtSn=13265852) · 공유마당 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)
 
-타격 부분을 발췌하고 여백, 저역, 음량, 감쇠를 조절해 무손실 FLAC으로 변환했습니다. 전체 출처와 라이선스는 앱의 ‘음원 및 서체’에서 확인하세요.
+타격 부분을 발췌하고 여백, 저역, 음량, 감쇠를 조절한 뒤, 파일 크기를 줄이기 위해 AAC 128kbps로 변환해 내장했습니다. 전체 출처와 라이선스는 앱의 ‘음원 및 서체’에서 확인하세요.
 
 
 
